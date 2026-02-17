@@ -1,4 +1,4 @@
-export default function HomePage() {
+export default function PublicHomePage() {
   return (
     <main className="min-h-screen flex items-center justify-center">
       <div className="text-center space-y-4">
